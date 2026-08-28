@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+.env
+*.sqlite3
+*.db
+
+# Virtual environments
+myenv/
+venv/
+env/
+.venv/
+
+# Node / React
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
